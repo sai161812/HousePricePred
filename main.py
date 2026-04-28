@@ -31,7 +31,7 @@ data=(pd.get_dummies(data, columns=['furnishingstatus'], drop_first=True))
 
 print("\n encoded dataset preview!")
 
-print(data.head()) #ENADAAA COMMENTS IRUKU NU PAKURIYAAA. COMMENTS IRUNTHA AI CODE ILA DAA EN REFERNCE KU NAA ADIPAN DAA VENNAAAA
+print(data.head())
 
 x = data.drop("price", axis = 1)
 y = data["price"]
