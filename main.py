@@ -25,7 +25,7 @@ binary_col = [
 ]
 
 for col in binary_col:
-    data[col] = data[col].map({"yes":1, "no":0}) # for a ml model to understand, we change the yes to 1 and no to 0
+    data[col] = data[col].map({"yes":1, "no":0}) 
 
 data=(pd.get_dummies(data, columns=['furnishingstatus'], drop_first=True))
 
