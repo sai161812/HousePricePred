@@ -10,7 +10,7 @@ data = pd.read_csv("houseprice.csv")
 
 print(data.head()) #prints the first 5 lines of the dataset. used to check if the dataset is loaded
 print(data.shape) #prints the number of rows and columns (rows, columns)
-print(data.columns) #shows the columns (horizontal)
+print(data.columns) 
 print(data.info()) #gives weather the column is an integer or object
 print(data.isnull().sum()) #checks for missing data and sums them up
 print(data.describe())
